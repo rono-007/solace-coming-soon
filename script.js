@@ -1,0 +1,1 @@
+const form=document.querySelector("#notify-form");const status=document.querySelector(".form-status");form?.addEventListener("submit",event=>{event.preventDefault();const email=new FormData(form).get("email");if(!email)return;status.textContent="You’re on the list. We’ll be in touch soon.";form.reset();});
