@@ -3,66 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173d32">
-  <meta name="description" content="A first look at Solace Tours & Travels. Explore thoughtful itineraries, flight enquiries and handpicked stays. Coming soon.">
-  <title>Solace Tours &amp; Travels · Coming soon</title>
-  <link rel="icon" href="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/icons/mountain-snow.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#153e34">
+  <meta name="description" content="Coming soon from Solace Tours &amp; Travels. Preview a Sikkim itinerary and discover how to plan tours, flights and stays with a travel planner.">
+  <title>Coming soon · Solace Tours &amp; Travels</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="./style.css">
-  <script defer src="./script.js"></script>
 </head>
 <body id="top">
-  <a class="skip" href="#preview">Skip to the preview</a>
-  <header class="masthead">
-    <a class="brand" href="#top" aria-label="Solace Tours and Travels home">
-      <img src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/icons/mountain-snow.svg" alt="" width="42" height="42">
-      <span>Solace<small>TOURS &amp; TRAVELS</small></span>
+  <a class="skip" href="#desk">Skip to the travel desk</a>
+  <header class="mast">
+    <a class="wordmark" href="#top" aria-label="Solace Tours and Travels home">
+      <img alt="" width="45" height="45" src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/icons/mountain-snow.svg">
+      <span>Solace<small>Tours &amp; Travels</small></span>
     </a>
-    <span class="launch"><i aria-hidden="true"></i> Coming soon</span>
+    <a class="navlink" href="#desk">The travel desk <span aria-hidden="true">↘</span></a>
   </header>
   <main>
-    <section class="cover" aria-labelledby="title">
-      <img class="panorama" src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/alpine-lake.webp" alt="An alpine lake beneath sunlit ridgelines" fetchpriority="high">
-      <div class="cover-copy">
-        <p class="kicker">Solace travel journal</p>
-        <h1 id="title">The quiet side<br>of <em>elsewhere.</em></h1>
-        <p class="intro">Choose a route, find a flight, or settle on a stay. Soon, you’ll be able to shape all three with a Solace travel planner.</p>
-        <a class="cover-link" href="#preview">Explore the preview <span aria-hidden="true">↓</span></a>
+    <section class="opening" aria-labelledby="launch-title">
+      <div class="folio">
+        <figure class="print">
+          <div class="art">
+            <img src="./assets/sikkim-print.png" width="1440" height="770" fetchpriority="high" alt="An illustrated Himalayan valley with snowy ridges, a winding river and a monastery under an apricot sun.">
+            <div class="lettering"><span>India / Eastern Himalaya</span><strong>Sikkim</strong></div>
+          </div>
+          <figcaption><span>Solace destination prints</span><span>Sikkim, India</span></figcaption>
+        </figure>
       </div>
-      <span class="signature" aria-hidden="true">Find your peace.</span>
+      <div class="announcement">
+        <p class="imprint"><i aria-hidden="true"></i> Website launch</p>
+        <h1 id="launch-title">Coming<br><em>soon.</em></h1>
+        <p class="lede">Five days in Sikkim, a flight to Paris, a garden stay in Ubud. Tell us the trip you have in mind. Solace will help plan the details.</p>
+        <a class="cta" href="#desk">See how it works <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
 
-    <section class="journal" id="preview" aria-labelledby="preview-title">
-      <div class="journal-head">
-        <div><p class="kicker">Inside Solace</p><h2 id="preview-title">Plan your journey.</h2></div>
-        <nav class="chapters" aria-label="Explore Solace features">
-          <a href="#tours">Tours</a><a href="#flights">Flights</a><a href="#stays">Stays</a>
-        </nav>
+    <section id="desk" class="desk" aria-labelledby="desk-title">
+      <div class="desk-intro">
+        <p class="imprint">Solace / Services</p>
+        <h2 id="desk-title">The travel desk.</h2>
+        <p>A first look at what you’ll be able to explore and enquire about when we open.</p>
       </div>
-
-      <article class="spread" id="tours" aria-labelledby="tour-title">
-        <figure><img src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/place-1.webp" alt="A Sikkim monastery framed by Himalayan peaks" loading="lazy"><figcaption>Sikkim, India</figcaption></figure>
-        <div class="page"><p class="kicker">Tour itineraries</p><h3 id="tour-title">A route you can<br>make your own.</h3>
-          <p>Browse by destination or travel style. Open a plan to see where each day takes you, then tell Solace the dates and pace you have in mind.</p>
-          <div class="example"><span>From the catalogue</span><strong>Sikkim Mountain Escape</strong><small>5 days · 4 nights · Sample itinerary</small></div>
-        </div>
-      </article>
-      <article class="spread" id="flights" aria-labelledby="flight-title">
-        <figure><img src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/flight.webp" alt="An aircraft wing above the clouds" loading="lazy"><figcaption>Above the clouds</figcaption></figure>
-        <div class="page"><p class="kicker">Flight enquiries</p><h3 id="flight-title">Start with two<br>points on a map.</h3>
-          <p>Share your departure city, destination and travel dates. Add your passenger count and preferred cabin so a planner can look into flights that fit.</p>
-          <div class="example"><span>Example enquiry</span><strong>Delhi to Paris</strong><small>Round trip · 2 passengers · Economy</small></div>
-        </div>
-      </article>
-      <article class="spread" id="stays" aria-labelledby="stay-title">
-        <figure><img src="https://cdn.jsdelivr.net/gh/rono-007/Solace_tour-travel@7e037f5dcd3edd3e78e5e06a7863d0a020233d53/frontend/public/assets/stay.webp" alt="A quiet resort terrace among the palms" loading="lazy"><figcaption>By the water</figcaption></figure>
-        <div class="page"><p class="kicker">Hotel enquiries</p><h3 id="stay-title">Somewhere to<br>stay awhile.</h3>
-          <p>Choose your check-in and check-out dates, rooms and guests. Tell Solace which neighbourhood or kind of property would make the trip feel right.</p>
-          <div class="example"><span>Example enquiry</span><strong>A garden stay in Ubud</strong><small>4 nights · 1 room · 2 guests</small></div>
-        </div>
-      </article>
+      <div class="directory">
+        <details name="service" open id="tours">
+          <summary><span class="number">01</span><span>Tour itineraries</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="entry"><p>Browse a destination’s day-by-day plans, compare trip lengths and choose a starting point for your own itinerary.</p>
+            <div class="route"><small>Sample plan · 5 days / 4 nights</small><strong>Sikkim Mountain Escape</strong>
+            <ol><li>Arrive in Gangtok</li><li>Visit monasteries and markets</li><li>Take a mountain day trip</li><li>Explore town at your pace</li><li>Depart</li></ol></div>
+          </div>
+        </details>
+        <details name="service" id="flights">
+          <summary><span class="number">02</span><span>Flight enquiries</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="entry"><p>Send your route, departure and return dates, passenger count and preferred cabin to a planner for flight options.</p>
+          <div class="route"><small>Example flight enquiry</small><strong>Delhi <span aria-label="to">→</span> Paris</strong><p>Round trip · Two passengers · Economy</p></div></div>
+        </details>
+        <details name="service" id="stays">
+          <summary><span class="number">03</span><span>Hotel stays</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div class="entry"><p>Share your dates, guests, rooms and preferred area. A planner can check properties and availability for your stay.</p>
+          <div class="route"><small>Example stay enquiry</small><strong>A garden stay in Ubud</strong><p>Four nights · One room · Two guests</p></div></div>
+        </details>
+      </div>
     </section>
   </main>
-  <footer><span>Solace Tours &amp; Travels</span><a href="#top">Back to top ↑</a></footer>
+  <footer><div><span>Solace Tours &amp; Travels</span><em>Find your peace.</em></div><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

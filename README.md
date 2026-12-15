@@ -1,5 +1,5 @@
-# Solace · Coming soon
+# Solace Coming Soon
 
-A responsive travel journal introducing Solace Tours & Travels. Visitors can browse previews of tour itineraries, flight enquiries, and hotel enquiries. Each chapter has a shareable fragment URL, and all chapters are readable when JavaScript is disabled.
+Static launch page for Solace Tours & Travels, featuring an original Sikkim travel print and native expandable previews of tours, flight enquiries and hotel stays. The Sikkim route is a sample, and the flight and stay are illustrative enquiries.
 
-Serve the repository root as a static site. No build step or account is required. Photography, the mountain mark, and fonts are served through jsDelivr from a pinned revision of the Solace travel site. The page collects no visitor details.
+Serve the repository root using any static host. The illustration is bundled in assets/sikkim-print.png. The mountain mark and typefaces reference the main Solace repository at a pinned revision. No scripts, subscriptions or build step are required.
