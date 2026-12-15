@@ -1,9 +1,5 @@
-# Solace Coming Soon
+# Solace · Coming soon
 
-A premium coming-soon landing page for Solace Tours & Travels.
+A responsive travel journal introducing Solace Tours & Travels. Visitors can browse previews of tour itineraries, flight enquiries, and hotel enquiries. Each chapter has a shareable fragment URL, and all chapters are readable when JavaScript is disabled.
 
-The page is a lightweight static site that preserves the Solace visual language: warm ivory, pine green, Baskerville serif type, Caveat handwritten accents, calm photography, and generous editorial spacing.
-
-Open `index.html` directly or deploy the repository with GitHub Pages, Netlify, Vercel, or Cloudflare Pages.
-
-The email field currently provides local confirmation only. Connect it to an email service before launch.
+Serve the repository root as a static site. No build step or account is required. Photography, the mountain mark, and fonts are served through jsDelivr from a pinned revision of the Solace travel site. The page collects no visitor details.
