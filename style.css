@@ -44,21 +44,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #92601c; outline-off
   border-radius: 60px;
   box-shadow: 0 8px 28px rgb(21 55 43 / 8%);
 }
-.wordmark { display: inline-flex; align-items: center; gap: 8px; }
-.wordmark i {
-  width: 42px;
-  height: 42px;
-  background: currentColor;
-  mask: url("./assets/icons/mountain-snow.svg") center / contain no-repeat;
-}
-.wordmark span { font: 36px/.84 var(--serif); letter-spacing: -2px; }
-.wordmark small {
-  display: block;
-  margin: 5px 0 0 2px;
-  font: 8px/1.6 "DM Sans", sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-}
+.wordmark { display: inline-flex; align-items: center; gap: 10px; padding-block: 2px; }
+.brand-mark { width: auto; height: 48px; display: block; flex-shrink: 0; }
+.brand-text { width: auto; height: 48px; display: block; flex-shrink: 0; }
 .navlink, .cta { display: inline-flex; align-items: center; gap: .9rem; min-height: 44px; padding: .6rem 1.25rem; border-radius: 99px; font-size: .9rem; }
 .navlink { background: #e9ece5; }
 .cta { background: var(--pine); color: white; }
@@ -73,8 +61,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #92601c; outline-off
   min-height: clamp(530px, 43vw, 690px);
   padding: 8.75rem max(7%, calc((100% - 1170px) / 2)) 6.5rem;
   border-radius: 26px;
-  background: linear-gradient(90deg, #fff9e8ec 0%, #fff9e8c9 27%, #fff9e842 55%, transparent 75%),
-    url("./assets/alpine-lake.webp") center / cover no-repeat;
+  background: linear-gradient(90deg, #fff9e8f2 0%, #fff9e8d4 28%, #fff9e854 54%, transparent 74%),
+    url("./assets/hero-valley.webp") center / cover no-repeat;
 }
 .hero-copy { max-width: 38rem; }
 .imprint { display: flex; align-items: center; gap: .75rem; margin: 0; font-size: .74rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
@@ -134,9 +122,8 @@ footer a { font-size: .875rem; text-decoration: underline; text-underline-offset
 }
 @media (max-width: 580px) {
   .mast { inset-block-start: 1.35rem; min-height: 56px; padding: .4rem .55rem .4rem .85rem; }
-  .wordmark i { width: 32px; height: 32px; }
-  .wordmark span { font-size: 29px; }
-  .wordmark small { font-size: 7px; }
+  .wordmark { gap: 7px; }
+  .brand-mark, .brand-text { height: 36px; }
   .navlink { font-size: .78rem; gap: .45rem; padding-inline: .8rem; }
   .hero {
     margin: 8px 8px 0;
@@ -144,8 +131,8 @@ footer a { font-size: .875rem; text-decoration: underline; text-underline-offset
     align-items: flex-end;
     padding: 10rem 6% 4.75rem;
     border-radius: 22px;
-    background-image: linear-gradient(0deg, #faf9f5f5 3%, #fff9e8e8 28%, #fff9e8bd 48%, transparent 74%), url("./assets/alpine-lake.webp");
-    background-position: center, 62% center;
+    background-image: linear-gradient(0deg, #faf9f5f5 3%, #fff9e8e8 28%, #fff9e8bd 48%, transparent 74%), url("./assets/hero-valley.webp");
+    background-position: center, 68% center;
   }
   h1 { font-size: clamp(3.35rem, 11vw, 4.5rem); }
   .intro { font-size: 1rem; }
