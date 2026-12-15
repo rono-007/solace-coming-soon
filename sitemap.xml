@@ -17,7 +17,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://solacetour.in/</loc>
-    <lastmod>2026-12-15T13:45:00+05:30</lastmod>
+    <lastmod>2026-12-15T14:05:00+05:30</lastmod>
     <!-- Hero visual applied via CSS background in style.css (listed here so Googlebot-Image discovers it) -->
     <image:image>
       <image:loc>https://solacetour.in/assets/hero-valley.webp</image:loc>

@@ -91,15 +91,19 @@ h1 { margin: 1rem 0 .75rem; font-size: clamp(4.25rem, 6.2vw, 6.35rem); line-heig
 .finder a:hover b { transform: translate(2px, 2px); }
 .desk { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 7vw, 7rem); margin-block: clamp(4rem, 8vw, 8rem); }
 h2 { font-size: clamp(2.6rem, 4vw, 4.3rem); line-height: 1.05; letter-spacing: -.055em; }
-.desk-intro > p { max-width: 31ch; margin: 1rem 0 1.75rem; }
+.desk-intro > p { max-width: 36ch; margin: 1rem 0 1.1rem; }
+.pill-row { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.pill-row li { padding: .28rem .72rem; border: 1px solid var(--line); border-radius: 99px; font-size: .78rem; background: #f3f5ef; color: var(--pine); }
 .postcard { position: relative; margin: 0; }
 .postcard img { width: 100%; height: auto; display: block; border-radius: 18px; }
 .postcard figcaption { margin: .45rem .25rem; font: 1.55rem Caveat, cursive; }
 details { border-top: 1px solid var(--line); }
 details:last-child { border-bottom: 1px solid var(--line); }
 summary { display: flex; justify-content: space-between; align-items: center; padding: 1.15rem .25rem; gap: 1rem; cursor: pointer; list-style: none; font: clamp(1.5rem, 2.3vw, 2rem) var(--serif); }
+.summary-label { display: block; }
+.summary-meta { display: block; margin-top: .25rem; font: .85rem/1.4 "DM Sans", sans-serif; color: #49675b; letter-spacing: 0; }
 summary::-webkit-details-marker { display: none; }
-.toggle { width: 2rem; height: 2rem; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; font: 1.15rem sans-serif; }
+.toggle { width: 2rem; height: 2rem; flex-shrink: 0; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; font: 1.15rem sans-serif; }
 .toggle::before { content: "+"; }
 details[open] .toggle::before { content: "−"; }
 .entry { padding: 0 .25rem 1.5rem; }
@@ -107,11 +111,11 @@ details[open] .toggle::before { content: "−"; }
 .route { padding: 1rem 1.2rem; background: #edf0e9; border-radius: 14px; }
 .route small, .route strong { display: block; }
 .route strong { margin-top: .25rem; font: 1.45rem var(--serif); }
-.route p, .route ol { margin: .6rem 0 0; }
-.route ol { padding-left: 1.25rem; }
+.route p, .route ol, .route-list { margin: .6rem 0 0; }
+.route ol, .route-list { padding-left: 1.25rem; }
+.route-list li + li { margin-top: .3rem; }
 footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-top: 1px solid var(--line); padding: 1.6rem 0; }
-footer span { display: block; font: 1.2rem var(--serif); }
-footer em { font: 1.25rem Caveat, cursive; }
+.footer-logo { width: auto; height: 56px; display: block; }
 footer a { font-size: .875rem; text-decoration: underline; text-underline-offset: .25rem; }
 @media (max-width: 760px) {
   .note { right: 6%; top: 25%; font-size: 1.7rem; }
@@ -141,6 +145,7 @@ footer a { font-size: .875rem; text-decoration: underline; text-underline-offset
   .finder a { padding: .65rem .25rem; }
   .finder a + a { border: 0; border-top: 1px solid var(--line); }
   .finder small { display: inline-block; width: 3.8rem; margin: 0; }
+  .footer-logo { height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
