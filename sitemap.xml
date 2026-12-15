@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Solace Tours & Travels (https://solacetour.in/)
+  In-Depth XML Sitemap + Google Image Sitemap
+
+  Notes for Google Search Console:
+  - Canonical root URL only (https://solacetour.in/). Duplicate variants such as /index.html are excluded.
+  - In-page fragment sections (#top, #desk, #tours, #flights, #stays) are intentionally omitted from <loc>
+    because Google ignores URL fragments and indexes their full static HTML content as part of /.
+  - Deprecated XML tags (<changefreq>, <priority>, <image:caption>, <image:title>, <image:geo_location>,
+    <image:license>) are intentionally omitted per current Google Search Central specifications; rich image
+    metadata and Schema.org ImageObject markup live in index.html.
+  - Expand into a <sitemapindex> (e.g., sitemap-pages.xml, sitemap-tours.xml) once dedicated destination,
+    flight, and stay pages are published.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://solacetour.in/</loc>
+    <lastmod>2026-12-15T13:30:45+05:30</lastmod>
+    <!-- Hero visual applied via CSS background in style.css (listed here so Googlebot-Image discovers it) -->
+    <image:image>
+      <image:loc>https://solacetour.in/assets/alpine-lake.webp</image:loc>
+    </image:image>
+    <!-- Featured Sikkim coming soon illustration (Sikkim, India) -->
+    <image:image>
+      <image:loc>https://solacetour.in/assets/sikkim-print.png</image:loc>
+    </image:image>
+  </url>
+</urlset>

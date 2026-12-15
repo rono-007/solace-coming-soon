@@ -1,0 +1,124 @@
+# robots.txt for Solace Tours & Travels (https://solacetour.in/)
+# Standard: RFC 9309 (Robots Exclusion Protocol)
+# Ordering: Specific Disallow rules precede broader Allow rules so both
+# longest-match crawlers (Googlebot) and first-match parsers behave identically.
+
+# -----------------------------------------------------------------------------
+# Google Search, Images & Rich Inspection
+# Ensures full access to HTML and /assets/ (CSS, JS, Webfonts, WebP, PNG, SVG)
+# so Mobile-First Googlebot can render the page and Core Web Vitals accurately.
+# -----------------------------------------------------------------------------
+User-agent: Googlebot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+User-agent: Googlebot-Image
+Disallow: /assets/icons/LICENSE
+Disallow: /.git/
+Disallow: /README.md
+Allow: /assets/alpine-lake.webp
+Allow: /assets/sikkim-print.png
+Allow: /assets/
+Allow: /
+
+User-agent: Google-InspectionTool
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+# -----------------------------------------------------------------------------
+# Other Search Engines
+# -----------------------------------------------------------------------------
+User-agent: Bingbot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+User-agent: Applebot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+User-agent: DuckDuckBot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+# -----------------------------------------------------------------------------
+# AI Search & Citation Crawlers (Allowed for brand & travel discovery)
+# -----------------------------------------------------------------------------
+User-agent: OAI-SearchBot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /
+
+User-agent: Claude-SearchBot
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /
+
+User-agent: Claude-User
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /
+
+# -----------------------------------------------------------------------------
+# Optional AI Model-Training Opt-Out
+# Note: Google-Extended controls Gemini model training only and does NOT affect
+# Google Search indexing or AI Overviews (which use Googlebot).
+# Uncomment any block below if you wish to block training-only crawlers:
+#
+# User-agent: Google-Extended
+# Disallow: /
+#
+# User-agent: GPTBot
+# Disallow: /
+#
+# User-agent: ClaudeBot
+# Disallow: /
+#
+# User-agent: CCBot
+# Disallow: /
+#
+# User-agent: Bytespider
+# Disallow: /
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# Default rule for all other well-behaved crawlers
+# -----------------------------------------------------------------------------
+User-agent: *
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /assets/icons/LICENSE
+Allow: /assets/
+Allow: /
+
+# XML Sitemap
+Sitemap: https://solacetour.in/sitemap.xml
